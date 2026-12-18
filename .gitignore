@@ -1,0 +1,46 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Java and Maven
+target/
+*.class
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Node and React
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.npm/
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# macOS and Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local database storage
+postgres-data/
+pgdata/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

@@ -1,0 +1,42 @@
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #34d399;
+  color: #070d18;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #334155 #070d18;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
