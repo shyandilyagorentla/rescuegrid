@@ -2,6 +2,8 @@
 
 ### Disaster Response & Emergency Coordination Platform
 
+![RescueGrid project cover](docs/branding/project-cover.svg)
+
 [![RescueGrid CI](https://github.com/shyandilyagorentla/rescuegrid/actions/workflows/ci.yml/badge.svg)](https://github.com/shyandilyagorentla/rescuegrid/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.2.0-6DB33F)
